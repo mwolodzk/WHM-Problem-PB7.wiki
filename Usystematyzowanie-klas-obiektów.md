@@ -8,10 +8,13 @@ Ustalenia przeprowadziłem na podstawie [Symfonii C++ standard Jerzego Grębosza
 > Ewentualne powiązanie klas w związki dziedziczenia sprawdza się bardzo łatwo. Wystarczy wypowiedzieć głośno zdanie
 > ,,Obiekt klasy A jest szczególnym rodzajem obiektu klasy B''
 
+* Obiekt rozwiązany graf ważony jest szczególnym rodzajem obiektu klasy graf ważony,
+
 ## Mieszczenie (zawieranie) w sobie obiektów innych klas
 
 > Związek klas polegający na mieszczeniu w sobie obiektu innej klasy łatwo sprawdzamy wygłaszając stwierdzenie ― 
 > ,,Obiekt klasy A składa się między innymi z obiektu klasy B.''
 > Jeśli zdanie zabrzmi sensownie, to obiekt klasy B jest składnikiem klasy A.
 
-* Analizator wyników składa się między innymi z wizualizatora wyników.
+* Analizator wyników składa się między innymi z wizualizatora wyników,
+* Graf ważony składa się między innymi z wierzchołków i krawędzi,
