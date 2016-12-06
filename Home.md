@@ -3,8 +3,10 @@ Welcome to the WHM-Problem-PB7 wiki!
 Refer to ― 
 ### Opis klas
 * [Sterownik doświadczeniem](https://github.com/mwolodzk/WHM-Problem-PB7/wiki/Sterownik-do%C5%9Bwiadczeniem)
-* [Generator grafów](https://github.com/mwolodzk/WHM-Problem-PB7/wiki/Generator-graf%C3%B3w)
 * [Graf ważony](https://github.com/mwolodzk/WHM-Problem-PB7/wiki/Graf-wa%C5%BCony)
+* [Rozwiązany graf ważony](https://github.com/mwolodzk/WHM-Problem-PB7/wiki/Rozwi%C4%85zany-graf-wa%C5%BCony)
+* [Wierzchołek lewego podgrafu](https://github.com/mwolodzk/WHM-Problem-PB7/wiki/Wierzcho%C5%82ek-lewego-podgrafu)
+* [Krawędź grafu ważonego](https://github.com/mwolodzk/WHM-Problem-PB7/wiki/Kraw%C4%99d%C5%BA-grafu-wa%C5%BConego)
 * [Symulator wyżarzania](https://github.com/mwolodzk/WHM-Problem-PB7/wiki/Sumulator-wy%C5%BCarzania)
 * [Analizator wyników](https://github.com/mwolodzk/WHM-Problem-PB7/wiki/Analizator-wynik%C3%B3w)
 * [Wizualizator wyników](https://github.com/mwolodzk/WHM-Problem-PB7/wiki/Wizualizator-wynik%C3%B3w)
