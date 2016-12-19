@@ -1,5 +1,5 @@
 ### Opis klas
-* [Sterownik doświadczeniem](https://github.com/mwolodzk/WHM-Problem-PB7/wiki/Sterownik-do%C5%9Bwiadczeniem)
+* [Doświadczenie](https://github.com/mwolodzk/WHM-Problem-PB7/wiki/Do%C5%9Bwiadczenie)
 * [Graf ważony](https://github.com/mwolodzk/WHM-Problem-PB7/wiki/Graf-wa%C5%BCony)
 * [Rozwiązany graf ważony](https://github.com/mwolodzk/WHM-Problem-PB7/wiki/Rozwi%C4%85zany-graf-wa%C5%BCony)
 * [Wierzchołek lewego podgrafu](https://github.com/mwolodzk/WHM-Problem-PB7/wiki/Wierzcho%C5%82ek-lewego-podgrafu)
