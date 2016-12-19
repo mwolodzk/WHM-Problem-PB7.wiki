@@ -1,8 +1,10 @@
-# Sterownik doświadczeniem
+# Doświadczenie
 
-Zarządza przeprowadzanym doświadczeniem lub serią doświadczeń, komunikując się z blokami wykonawczymi.
+Zarządza przeprowadzanym doświadczeniem lub serią doświadczeń, komunikując się z blokami wykonawczymi. Tworzy warstwę komunikacji z użytkownikiem programu.
 W kontekście [problemu PB7](https://github.com/mwolodzk/WHM-Problem-PB7) do jego obowiązków należy ― 
 
+* proszenie o podanie nazwy pliku z kompletnym grafem ważonym,
+* ustalanie czy losowo generować graf, czy odczytać strukturę z pliku,
 * ustalanie parametrów symulowanego wyżarzania — temperaturę, ….
 * ustalanie rodzaju algorytmu schładzania, w tym schładzania jednorodnego i niejednorodnego,
 * ustalanie schematu schładzania,
