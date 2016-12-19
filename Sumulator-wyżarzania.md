@@ -7,3 +7,5 @@ Stanowi implementację algorytmu symulowanego wyżarzania do obliczania najlepsz
 * szuka optymalnego rozwiązania problemu przydziału w grafie ważonym metodą symulowanego wyżarzania,
 * udostępnia najlepsze znalezione rozwiązanie w standardowym formacie,
 * przechowuje czas rozwiązywania problemu, ilość użytej pamięci, ilość iteracji ….
+* tworzy lokalną kopię grafu ważonego na którym wykonany będzie algorytm,
+
